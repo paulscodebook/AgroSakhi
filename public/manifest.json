@@ -1,6 +1,6 @@
 {
-  "name": "Agri Advisor - Agricultural AI Assistant",
-  "short_name": "Agri Advisor",
+  "name": "Agrosakhi - Smarter farming starts here",
+  "short_name": "Agrosakhi",
   "description": "AI-powered agricultural advisor for Indian farmers",
   "start_url": "/",
   "display": "standalone",
